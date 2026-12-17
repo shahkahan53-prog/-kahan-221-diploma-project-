@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/toolbar"
+            android:gravity="center_vertical"
+            android:minHeight="?attr/actionBarSize"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/spacing_8">
+
+            <View
+                android:layout_width="@dimen/spacing_15"
+                android:layout_height="0dp" />
+
+            <TextView
+                android:id="@+id/dialog_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/custom_font_medium"
+                android:text="@string/title_history_add"
+                android:textColor="@color/textIconPrimary"
+                android:textSize="@dimen/txt_large" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <ImageView
+                android:id="@+id/img_close"
+                android:layout_width="@dimen/spacing_40"
+                android:layout_height="?attr/actionBarSize"
+                android:background="@drawable/button_overlay"
+                android:clickable="true"
+                android:focusable="true"
+                android:padding="@dimen/spacing_8"
+                app:srcCompat="@drawable/ic_close"
+                app:tint="@color/toolbarIconText" />
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/softBg" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="@dimen/spacing_10" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/spacing_20">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:hintAnimationEnabled="false"
+                app:hintEnabled="false">
+
+                <EditText
+                    android:id="@+id/code"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/spacing_50"
+                    android:background="@drawable/edit_text_round"
+                    android:fontFamily="@font/custom_font"
+                    android:hint="@string/hint_order_code"
+                    android:inputType="text"
+                    android:maxLength="50"
+                    android:textColor="@color/textIconPrimary"
+                    android:textColorHint="@color/textIconSecondary"
+                    android:textSize="@dimen/txt_small" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/spacing_10"
+            android:paddingTop="@dimen/spacing_5"
+            android:paddingBottom="@dimen/spacing_10">
+
+            <TextView
+                android:id="@+id/tv_message"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/spacing_10"
+                android:paddingHorizontal="@dimen/spacing_5"
+                android:textColor="@color/textIconSecondary"
+                android:textSize="@dimen/txt_small"
+                app:fontFamily="@font/custom_font_medium"
+                tools:text="Error Message" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <ProgressBar
+                android:id="@+id/progress_loading"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/bt_submit"
+                style="@style/Base.Widget.AppCompat.Button.Borderless"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/spacing_36"
+                android:layout_marginHorizontal="@dimen/spacing_10"
+                android:layout_marginBottom="@dimen/spacing_15"
+                android:background="@drawable/button_primary"
+                android:paddingHorizontal="@dimen/spacing_20"
+                android:text="@string/FIND"
+                android:textColor="@color/white"
+                android:textSize="@dimen/txt_small"
+                app:fontFamily="@font/custom_font_medium" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

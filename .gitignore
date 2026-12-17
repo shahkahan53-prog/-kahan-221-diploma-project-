@@ -1,0 +1,21 @@
+# Android / Gradle build & cache
+**/build/
+**/.gradle/
+**/.idea/
+**/local.properties
+*.iml
+*.apk
+*.aab
+*.ap_
+*.dex
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Firebase config (contains API keys)
+**/google-services.json

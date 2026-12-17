@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white"
+    android:orientation="vertical"
+    android:padding="@dimen/spacing_14">
+
+    <com.balysv.materialripple.MaterialRippleLayout
+        android:id="@+id/lyt_parent"
+        style="@style/RippleStyleBlack"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        android:focusable="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RelativeLayout
+                android:id="@+id/lyt_image"
+                android:layout_width="@dimen/wishlist_item_img"
+                android:layout_height="@dimen/wishlist_item_img">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    app:cardCornerRadius="@dimen/spacing_8"
+                    app:cardElevation="0dp"
+                    app:cardUseCompatPadding="false">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@color/softBg">
+
+                        <ImageView
+                            android:layout_width="@dimen/spacing_20"
+                            android:layout_height="@dimen/spacing_20"
+                            android:layout_centerInParent="true"
+                            android:src="@drawable/ic_hourglass_top"
+                            app:tint="@color/textIconSecondary" />
+
+                        <ImageView
+                            android:id="@+id/image"
+                            android:layout_width="@dimen/news_item_img"
+                            android:layout_height="@dimen/news_item_img"
+                            android:scaleType="centerCrop" />
+
+                    </RelativeLayout>
+
+                </androidx.cardview.widget.CardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    app:cardBackgroundColor="@android:color/transparent"
+                    app:cardCornerRadius="@dimen/spacing_8"
+                    app:cardElevation="0dp"
+                    app:cardUseCompatPadding="false"
+                    app:strokeColor="@color/line_overlay"
+                    app:strokeWidth="1dp" />
+
+            </RelativeLayout>
+
+            <View
+                android:layout_width="@dimen/spacing_18"
+                android:layout_height="0dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_4"
+                    android:fontFamily="@font/custom_font_medium"
+                    android:maxLines="2"
+                    android:text="Title Placed Here"
+                    android:textColor="@color/textIconPrimary"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/date"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_4"
+                    android:fontFamily="@font/custom_font"
+                    android:text="16 Mar 2016"
+                    android:textColor="@color/textIconSecondary"
+                    android:textSize="@dimen/txt_small" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </com.balysv.materialripple.MaterialRippleLayout>
+
+
+</LinearLayout>

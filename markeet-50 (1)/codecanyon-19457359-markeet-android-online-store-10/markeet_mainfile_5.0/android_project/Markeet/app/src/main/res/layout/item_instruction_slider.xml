@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/lyt_parent"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_centerVertical="true"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_15"
+            android:fontFamily="@font/custom_font_semi_bold"
+            android:text="DISCOVER"
+            android:textColor="@color/textIconPrimary"
+            android:textSize="@dimen/txt_xlarge" />
+
+        <TextView
+
+            android:id="@+id/description"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_10"
+            android:fontFamily="@font/custom_font_medium"
+            android:text="Find Featured and Premium \nItem From Our Store"
+            android:textAlignment="center"
+            android:textColor="@color/textIconSecondary"
+            android:textSize="@dimen/txt_medium" />
+
+        <ImageView
+            android:id="@+id/image"
+            android:layout_width="250dp"
+            android:layout_height="250dp"
+            android:layout_marginTop="@dimen/spacing_50"
+            android:layout_marginBottom="@dimen/spacing_35"
+            android:padding="@dimen/spacing_28"
+            android:src="@drawable/intro_img_1" />
+
+    </LinearLayout>
+
+</RelativeLayout>

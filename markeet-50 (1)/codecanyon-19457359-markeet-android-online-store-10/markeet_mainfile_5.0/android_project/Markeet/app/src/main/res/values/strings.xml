@@ -1,0 +1,222 @@
+<resources>
+    <string name="app_name">Snapshop</string>
+    <string name="app_tag_line">Online Store for Everyone</string>
+
+    <string name="title_about">About</string>
+    <string name="content_about">Markeet is an online store that sells various types of products, such as clothes, mobile phones, home appliances, and other products. Excellent product quality and competitive prices.
+        \n\nThis application is just a demo of the items on Envato</string>
+
+    <string name="develop_by">Develop by Dream Space</string>
+
+    <string name="title_activity_notifications">Notifications</string>
+    <string name="title_activity_wishlist">Wishlist</string>
+    <string name="title_activity_cart">Shopping Cart</string>
+    <string name="title_activity_checkout">Checkout</string>
+    <string name="title_activity_history">Order History</string>
+    <string name="title_activity_settings">Settings</string>
+
+    <!--All data for ActivityMain.java -->
+    <string name="menu_home">Home</string>
+    <string name="menu_category">Categories</string>
+    <string name="menu_news_info">News Info</string>
+    <string name="menu_profile">Profile</string>
+    <string name="str_nav_shopping_cart">Shopping Cart</string>
+    <string name="str_nav_wishlist">Wishlist</string>
+    <string name="str_nav_history">Order History</string>
+    <string name="str_nav_notifications">Notifications</string>
+    <string name="str_nav_instruction">Instruction</string>
+    <string name="str_nav_contact_us">Contact us</string>
+    <string name="str_nav_rate">Rate this</string>
+    <string name="str_nav_about">About</string>
+
+    <!--All data for ActivityCategoryDetails.java -->
+    <string name="title_dialog_sort">Product Sort</string>
+
+    <!--All data for ActivityProductDetails.java -->
+    <string name="please_wait_text">Please wait until data loaded</string>
+    <string name="categories_product">Categories :&#160;</string>
+    <string name="cannot_add_wishlist">cannot add to wishlist</string>
+    <string name="add_wishlist">Add to wishlist</string>
+    <string name="remove_wishlist">Remove from wishlist</string>
+    <string name="add_cart">Add to shopping cart</string>
+    <string name="remove_cart">Remove from shopping cart</string>
+    <string name="msg_out_of_stock">Ops, Product out of stock</string>
+    <string name="msg_suspend">Ops, Product is suspend</string>
+    <string name="out_of_stock">OUT OF STOCK</string>
+    <string name="suspend">SUSPEND</string>
+    <string name="ready_stock">READY STOCK</string>
+    <string name="bt_add_cart">ADD TO CART</string>
+    <string name="bt_remove_cart">REMOVE FROM CART</string>
+
+    <!--All data for ActivitySplash.java -->
+    <string name="title_unable_connect">Unable connect to server</string>
+    <string name="msg_unable_connect">Server temporary down or under maintenance</string>
+    <string name="msg_app_out_date">Application is out of date, please update to get latest version</string>
+    <string name="msg_no_internet">Please check your Internet connection and try again</string>
+    <string name="title_info">Information</string>
+    <string name="message_failed_config">Failed when load config</string>
+    <string name="title_no_internet">No Internet Connection</string>
+
+    <!--All data for ActivityWishlist.java -->
+    <string name="msg_wishlist_empty">Wishlist is empty</string>
+
+    <!--All data for ActivityShoppingCart.java -->
+    <string name="msg_cart_empty">Shopping Cart is empty</string>
+    <string name="before_tax">( Before tax )</string>
+    <string name="total_sub">Order&#160;</string>
+    <string name="stock">Stock : &#160;</string>
+
+    <!--All data for ActivitySearch.java -->
+    <string name="ALL">ALL</string>
+    <string name="Category">Category :&#160;</string>
+    <string name="hint_input_search">Search input</string>
+    <string name="please_fill">Please Fill Search Input</string>
+
+    <!--All data for ActivityOrderHistory.java -->
+    <string name="hint_order_code">Order Code</string>
+    <string name="msg_history_empty">Order History is empty</string>
+    <string name="title_history_details">Order Details</string>
+    <string name="title_history_add">Order History Add</string>
+    <string name="please_fill_order_code">Please fill order code</string>
+    <string name="order_already_exist">Order already exist</string>
+    <string name="order_added">Order with code : %s added successfully</string>
+    <string name="order_status">Order Status</string>
+    <string name="payment_status">Payment Status</string>
+
+    <string name="STATUS_WAITING">WAITING</string>
+    <string name="STATUS_PROCESSED">PROCESSED</string>
+    <string name="STATUS_CANCEL">CANCEL</string>
+
+    <string name="PAYMENT_PAID">PAID</string>
+    <string name="PAYMENT_REFUND">REFUND</string>
+    <string name="PAYMENT_PENDING">PENDING</string>
+    <string name="PAYMENT_EXPIRED">EXPIRED</string>
+    <string name="PAYMENT_DENIED">DENIED</string>
+    <string name="UNKNOWN">UNKNOWN</string>
+
+    <!--All data for ActivityNotification.java -->
+    <string name="msg_notif_empty">Notification is empty</string>
+    <string name="default_notification_channel_id">Default</string>
+
+    <!--All data for ActivityCheckout.java -->
+    <string name="cost_details">Cost</string>
+    <string name="sub_total">Subtotal :&#160;</string>
+    <string name="shipping">Shipping&#160;</string>
+    <string name="tax">Tax&#160;</string>
+    <string name="total_fess">Total :&#160;</string>
+    <string name="buyer_profile">Shipping</string>
+    <string name="hint_name">Name</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_phone">Phone</string>
+    <string name="hint_address">Address</string>
+    <string name="hint_shipping">Shipping location</string>
+    <string name="hint_date_ship">Date Shipping</string>
+    <string name="hint_comment">Comment</string>
+    <string name="product_order_list">Order</string>
+    <string name="hint_input_location">Type location</string>
+    <string name="shipping_economy">Economy</string>
+    <string name="shipping_regular">Regular</string>
+    <string name="shipping_express">Express</string>
+
+    <string name="invalid_name">invalid name</string>
+    <string name="invalid_email">invalid email</string>
+    <string name="invalid_phone">invalid phone</string>
+    <string name="invalid_address">invalid address</string>
+    <string name="invalid_shipping">invalid shipping</string>
+    <string name="invalid_date_ship">invalid date shipping</string>
+    <string name="invalid_comment">invalid comment</string>
+
+    <string name="title_please_wait">Please Wait</string>
+    <string name="content_submit_checkout">Submit Checkout&#8230;</string>
+    <string name="confirmation">Confirmation</string>
+    <string name="confirm_checkout">Are you sure want to checkout this order?</string>
+    <string name="failed_checkout">
+        Oops, Failed when checkout order
+        \n\nMake sure you have internet connection, or if you need help please Contact Us from menu Settings
+    </string>
+    <string name="success_checkout">Congratulation</string>
+    <string name="msg_success_checkout">
+        Successfully checkout order.\nYour order code : %1$s.
+    </string>
+    <string name="process_checkout">PROCESS CHECKOUT</string>
+
+    <!--All data ActivityNewsInfoDetails.java -->
+    <string name="featured">featured</string>
+
+    <!--All data for ActivityDialogNotification.java -->
+    <string name="title_notif_details">Notification Details</string>
+    <string name="title_notif">Notification</string>
+
+    <!--All data ActivityFullScreenImage.java -->
+    <string name="image_of">%1$d of %2$d</string>
+
+    <!--All data related about page-->
+    <!--Size three array below must be same -->
+    <string-array name="about_title_array">
+        <item>WELCOME</item>
+        <item>DISCOVER PRODUCT</item>
+        <item>ADD TO CART</item>
+        <item>VERIFY AND RECEIVE</item>
+    </string-array>
+
+    <string-array name="about_description_array">
+        <item>Markeet is Premium Online Shopping\nPlatform for Everyone</item>
+        <item>Search Latest and Featured Product\nWith Best Price</item>
+        <item>Add to Cart All Product You need\nAnd Checkout the Order</item>
+        <item>We Will Verify Your Order\nPay the Bill and Receive the Product</item>
+    </string-array>
+
+    <integer-array name="about_images_array">
+        <item>@drawable/intro_img_1</item>
+        <item>@drawable/intro_img_2</item>
+        <item>@drawable/intro_img_3</item>
+        <item>@drawable/intro_img_4</item>
+    </integer-array>
+
+    <!-- Sort By Label -->
+    <string name="sort_new_old">Time : New to Old</string>
+    <string name="sort_old_new">Time : Old to New</string>
+    <string name="sort_low_high">Price : Low to High</string>
+    <string name="sort_high_low">Price : High to Low</string>
+    <string name="sort_discount">Discount</string>
+
+    <!-- Other String -->
+    <string name="app_version">Version</string>
+    <string name="copyright">Copyright © 2016 Dream Space. \nAll right reserved</string>
+    <string name="version_unknown">Unknown</string>
+    <string name="empty_state_no_data">There are no data\nto show</string>
+    <string name="failed_text">Something went wrong\ntap to retry</string>
+    <string name="no_internet_text">No internet connection\ntap to retry</string>
+    <string name="data_not_found">Data not found</string>
+    <string name="no_item">No Item</string>
+    <string name="msg_data_loaded">Data loaded</string>
+    <string name="title_delete_confirm">Delete Confirmation</string>
+    <string name="cart_delete_confirm">Are you sure want to delete</string>
+    <string name="content_delete_confirm">Are you sure want to delete all&#160;</string>
+    <string name="content_delete_one_confirm">Are you sure want to delete Order %s&#160;</string>
+    <string name="delete_success">Delete successfully</string>
+    <string name="msg_copied_clipboard">Text copied to clipboard</string>
+    <string name="failed">Failed</string>
+    <string name="section_product">Products</string>
+    <string name="section_news_info">News Info</string>
+
+    <string name="CONTINUE">CONTINUE</string>
+    <string name="SALE">SALE</string>
+    <string name="OK">OK</string>
+    <string name="GOT_IT">GOT IT</string>
+    <string name="YES">YES</string>
+    <string name="NO">NO</string>
+    <string name="SETTING">SETTING</string>
+    <string name="CANCEL">CANCEL</string>
+    <string name="CLOSE">CLOSE</string>
+    <string name="UPDATE">UPDATE</string>
+    <string name="RETRY">RETRY</string>
+    <string name="TRY_AGAIN">TRY AGAIN</string>
+    <string name="DELETE">DELETE</string>
+    <string name="OPEN">OPEN</string>
+    <string name="NEXT">NEXT</string>
+    <string name="SKIP">SKIP</string>
+    <string name="PAY_NOW">PAY NOW</string>
+    <string name="FIND">FIND</string>
+
+</resources>

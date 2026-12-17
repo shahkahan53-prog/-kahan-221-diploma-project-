@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/mainBg"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/toolbar"
+            android:gravity="center_vertical"
+            android:minHeight="?attr/actionBarSize"
+            android:orientation="horizontal">
+
+            <View
+                android:id="@+id/view_space"
+                android:layout_width="@dimen/spacing_15"
+                android:layout_height="0dp" />
+
+            <ImageView
+                android:id="@+id/logo"
+                android:layout_width="@dimen/spacing_25"
+                android:layout_height="@dimen/spacing_25"
+                android:src="@drawable/logo_small"
+                app:tint="@color/primary" />
+
+            <View
+                android:layout_width="@dimen/spacing_15"
+                android:layout_height="0dp" />
+
+            <TextView
+                android:id="@+id/dialog_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/title_notif"
+                android:fontFamily="@font/custom_font_medium"
+                android:textColor="@color/textIconPrimary"
+                android:textSize="@dimen/txt_large" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <com.balysv.materialripple.MaterialRippleLayout
+                style="@style/RippleStyleWhite"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:id="@+id/img_close"
+                    android:layout_width="?attr/actionBarSize"
+                    android:layout_height="?attr/actionBarSize"
+                    android:padding="@dimen/spacing_15"
+                    android:src="@drawable/ic_close"
+                    app:tint="@color/toolbarIconText" />
+
+            </com.balysv.materialripple.MaterialRippleLayout>
+        </LinearLayout>
+
+        <RelativeLayout
+            android:id="@+id/lyt_image"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/softBg">
+
+            <ImageView
+                android:layout_width="@dimen/spacing_30"
+                android:layout_height="@dimen/spacing_30"
+                android:layout_centerInParent="true"
+                android:src="@drawable/ic_hourglass_top"
+                app:tint="@color/textIconSecondary" />
+
+            <ImageView
+                android:id="@+id/image"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:fitsSystemWindows="true"
+                android:scaleType="centerCrop"
+                android:visibility="visible" />
+
+        </RelativeLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/spacing_15">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:visibility="visible">
+
+                <ImageView
+                    android:layout_width="@dimen/spacing_15"
+                    android:layout_height="@dimen/spacing_15"
+                    android:src="@drawable/ic_date"
+                    app:tint="@color/textIconSecondary" />
+
+                <View
+                    android:layout_width="@dimen/spacing_6"
+                    android:layout_height="0dp" />
+
+                <TextView
+                    android:id="@+id/date"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/custom_font"
+                    android:text="06 Augustus 2016"
+                    android:textColor="@color/textIconSecondary"
+                    android:textSize="@dimen/txt_small" />
+
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_10"
+                android:text="Notification Title will be here"
+                android:fontFamily="@font/custom_font_medium"
+                android:textColor="@color/textIconPrimary"
+                android:textSize="@dimen/txt_large" />
+
+            <TextView
+                android:id="@+id/content"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_3"
+                android:text="Content will be here"
+                android:fontFamily="@font/custom_font"
+                android:textColor="@color/textIconPrimary"
+                android:textSize="@dimen/txt_medium" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/lyt_action"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="right|end"
+            android:orientation="horizontal"
+            android:padding="@dimen/spacing_2">
+
+            <Button
+                android:id="@+id/bt_delete"
+                style="@style/Base.Widget.AppCompat.Button.Borderless"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/custom_font"
+                android:text="@string/DELETE"
+                android:textColor="@color/textIconPrimary"
+                android:textSize="@dimen/txt_medium" />
+
+            <Button
+                android:id="@+id/bt_open"
+                style="@style/Base.Widget.AppCompat.Button.Borderless"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/OPEN"
+                android:fontFamily="@font/custom_font"
+                android:textColor="@color/primary"
+                android:textSize="@dimen/txt_medium" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

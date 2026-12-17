@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/failed_message"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/spacing_10"
+            android:fontFamily="@font/custom_font"
+            android:gravity="center"
+            android:text="Failed retry"
+            android:textColor="@color/textIconSecondary"
+            android:textSize="@dimen/txt_medium" />
+
+        <Button
+            android:id="@+id/failed_retry"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/spacing_30"
+            android:background="@drawable/button_overlay"
+            android:fontFamily="@font/custom_font_medium"
+            android:text="@string/TRY_AGAIN"
+            android:textColor="@color/textIconPrimary"
+            android:textSize="@dimen/txt_small" />
+    </LinearLayout>
+
+</RelativeLayout>

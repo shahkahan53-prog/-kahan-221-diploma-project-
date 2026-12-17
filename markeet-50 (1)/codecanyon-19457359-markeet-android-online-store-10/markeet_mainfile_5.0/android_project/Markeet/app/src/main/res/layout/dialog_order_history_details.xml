@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/spacing_15"
+    app:cardCornerRadius="@dimen/card_radius"
+    app:cardUseCompatPadding="false">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@android:color/white"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/toolbar"
+                android:gravity="center_vertical"
+                android:minHeight="?attr/actionBarSize"
+                android:orientation="horizontal">
+
+                <View
+                    android:layout_width="@dimen/spacing_18"
+                    android:layout_height="0dp" />
+
+                <TextView
+                    android:id="@+id/dialog_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/custom_font_medium"
+                    android:text="@string/title_history_details"
+                    android:textColor="@color/textIconPrimary"
+                    android:textSize="@dimen/txt_large" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <ImageView
+                    android:id="@+id/img_delete"
+                    android:layout_width="@dimen/spacing_40"
+                    android:layout_height="?attr/actionBarSize"
+                    android:background="@drawable/button_overlay"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:padding="@dimen/spacing_8"
+                    app:srcCompat="@drawable/ic_delete"
+                    app:tint="@color/toolbarIconText" />
+
+                <ImageView
+                    android:id="@+id/img_close"
+                    android:layout_width="@dimen/spacing_40"
+                    android:layout_height="?attr/actionBarSize"
+                    android:background="@drawable/button_overlay"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:padding="@dimen/spacing_8"
+                    app:srcCompat="@drawable/ic_close"
+                    app:tint="@color/toolbarIconText" />
+
+                <View
+                    android:layout_width="@dimen/spacing_8"
+                    android:layout_height="0dp" />
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/softBg" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingTop="@dimen/spacing_15"
+                android:paddingBottom="@dimen/spacing_15">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="@dimen/spacing_18">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/total"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/custom_font_medium"
+                            android:text="65 IND"
+                            android:textColor="@color/colorPrice"
+                            android:textSize="@dimen/txt_xlarge" />
+
+
+                        <TextView
+                            android:id="@+id/buyer_name"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/custom_font"
+                            android:text="Buyer Name"
+                            android:textColor="@color/textIconPrimary"
+                            android:textSize="@dimen/txt_small" />
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_weight="1" />
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:id="@+id/copy"
+                            android:layout_width="@dimen/spacing_30"
+                            android:layout_height="@dimen/spacing_30"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:padding="@dimen/spacing_6"
+                            android:src="@drawable/ic_content_copy"
+                            app:tint="@color/textIconSecondary" />
+
+                        <TextView
+                            android:id="@+id/code"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="XR9654OT"
+                            android:textColor="@color/textIconPrimary"
+                            android:textSize="@dimen/txt_large"
+                            app:fontFamily="monospace" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_10"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="@dimen/spacing_18">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center_vertical"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:fontFamily="@font/custom_font"
+                            android:text="@string/order_status"
+                            android:textColor="@color/textIconSecondary"
+                            android:textSize="@dimen/txt_medium" />
+
+                        <View
+                            android:layout_width="0dp"
+                            android:layout_height="0dp"
+                            android:layout_weight="1" />
+
+                        <TextView
+                            android:id="@+id/status"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/custom_font"
+                            android:text="@string/STATUS_WAITING"
+                            android:textColor="@color/textIconPrimary"
+                            android:textSize="@dimen/txt_medium" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center_vertical"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/custom_font"
+                            android:text="@string/payment_status"
+                            android:textColor="@color/textIconSecondary"
+                            android:textSize="@dimen/txt_medium" />
+
+                        <View
+                            android:layout_width="0dp"
+                            android:layout_height="0dp"
+                            android:layout_weight="1" />
+
+                        <TextView
+                            android:id="@+id/payment_status"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/custom_font"
+                            android:text="@string/PAYMENT_PAID"
+                            android:textColor="@color/textIconPrimary"
+                            android:textSize="@dimen/txt_medium" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="@dimen/spacing_16"
+                android:scrollbars="vertical"
+                android:scrollingCache="true"
+                app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+
+            <Button
+                android:id="@+id/bt_pay_now"
+                style="@style/Base.Widget.AppCompat.Button.Borderless"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/spacing_36"
+                android:layout_margin="@dimen/spacing_14"
+                android:background="@drawable/button_primary"
+                android:text="@string/PAY_NOW"
+                android:textColor="@color/white"
+                android:textSize="@dimen/txt_small"
+                app:fontFamily="@font/custom_font_medium" />
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.cardview.widget.CardView>
